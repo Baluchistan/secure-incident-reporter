@@ -1,0 +1,21 @@
+{
+  "name": "secure-incident-reporter",
+  "version": "0.1.0",
+  "description": "Censorship-resistant, encrypted CLI tool for reporting human rights abuses.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "crypto-js": "^4.1.1"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.1.1",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.1.0",
+    "jest": "^29.5.0"
+  }
+}
