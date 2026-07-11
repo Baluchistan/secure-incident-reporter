@@ -1,6 +1,6 @@
 {
   "name": "secure-incident-reporter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Censorship-resistant, encrypted CLI tool for reporting human rights abuses.",
   "main": "dist/index.js",
   "scripts": {
